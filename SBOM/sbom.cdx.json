@@ -1,0 +1,230 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://sourceware.org/debugedit"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later AND GPL-2.0-or-later AND LGPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "debugedit",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "debugedit"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ec9206497eba91975e7d1b3df266fb68c702697172b7f875f0f6dd1f98358f61"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a625d626aaca8c1ab5ca1d4ad39ee1af22b4edc5e8500795f7c7e30668b92a8e"
+        }
+      ],
+      "purl": "pkg:rpm/debugedit@5.0-1",
+      "type": "library",
+      "version": "5.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e9ecd7d350bebae1f178ce6776ca19a648b6fe8fa22f5b3044b38d7899aa553e"
+        }
+      ],
+      "name": "debugedit-5.0.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://sourceware.org/ftp/debugedit/5.0/debugedit-5.0.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "debugedit-5.0.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e45ccc8bf1a9608a29432d3b4bb1680b6847ab146b32c618f374612ffeed5723"
+        }
+      ],
+      "name": "0001-tweak-find-debuginfo.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/debugedit/0001-tweak-find-debuginfo.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0001-tweak-find-debuginfo.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f931226d2a89004bf0c4ac5318d9cce6eae80a916762602b758c7fe3e25a15ad"
+        }
+      ],
+      "name": "0002-do-not-check-for-exec-permission.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/debugedit/0002-do-not-check-for-exec-permission.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0002-do-not-check-for-exec-permission.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "78510957b725814286d10896c4237fa4157e60ac48eb788035d0f33b3323d403"
+        }
+      ],
+      "name": "0003-tests-Handle-zero-directory-entry-in-.debug_line-DWA.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/debugedit/0003-tests-Handle-zero-directory-entry-in-.debug_line-DWA.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0003-tests-Handle-zero-directory-entry-in-.debug_line-DWA.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "48fec0aa43ad4986a425b9024d4c060c660728ac9df1ab0a7a675d5cb2009ba9"
+        }
+      ],
+      "name": "0004-scripts-find-debuginfo.in-retain-.note.GNU-stack-sec.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "4"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/debugedit/0004-scripts-find-debuginfo.in-retain-.note.GNU-stack-sec.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0004-scripts-find-debuginfo.in-retain-.note.GNU-stack-sec.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://sourceware.org/debugedit"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later AND GPL-2.0-or-later AND LGPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "debugedit",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "debugedit"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ec9206497eba91975e7d1b3df266fb68c702697172b7f875f0f6dd1f98358f61"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a625d626aaca8c1ab5ca1d4ad39ee1af22b4edc5e8500795f7c7e30668b92a8e"
+        }
+      ],
+      "purl": "pkg:rpm/debugedit@5.0-1",
+      "type": "library",
+      "version": "5.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

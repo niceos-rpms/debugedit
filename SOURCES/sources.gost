@@ -1,0 +1,5 @@
+1c77c4229828494f8fe48666c0aae4dabdc4d57f7720a7754aad49dbeedc6f89  0001-tweak-find-debuginfo.patch
+0ed98303931f327f204e9a8c2dddd71f0baa510ef73cafcd8c5d33edc4e59fa3  0002-do-not-check-for-exec-permission.patch
+fc59de01a430f59f33039bf3c37b03472b4e067d4b32650006ab580684616e1a  0003-tests-Handle-zero-directory-entry-in-.debug_line-DWA.patch
+cf3e345f251b0813cf330391335fa96873e67f1efc28b608f06bff2777d6c18c  0004-scripts-find-debuginfo.in-retain-.note.GNU-stack-sec.patch
+c036403ec031f8febaf036d9c2eee91bf7d4a2ca052f85adc96b7e0e7f902a6b  debugedit-5.0.tar.xz

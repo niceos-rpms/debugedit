@@ -1,0 +1,155 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:debugedit:debugedit:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "gcc",
+      "help2man",
+      "make"
+    ],
+    "Requires": [
+      "(coreutils or coreutils-selinux)",
+      "(gdb or gdb-minimal)",
+      "dwz",
+      "elfutils",
+      "gawk",
+      "xz"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/debugedit@5.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "a625d626aaca8c1ab5ca1d4ad39ee1af22b4edc5e8500795f7c7e30668b92a8e",
+  "metadata_format": 2,
+  "package_dir": "debugedit",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/debugedit.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "debugedit-5.0.tar.xz",
+        "gost12": "c036403ec031f8febaf036d9c2eee91bf7d4a2ca052f85adc96b7e0e7f902a6b",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "debugedit-5.0.tar.xz",
+        "remote_url": "https://sourceware.org/ftp/debugedit/5.0/debugedit-5.0.tar.xz",
+        "sha256": "e9ecd7d350bebae1f178ce6776ca19a648b6fe8fa22f5b3044b38d7899aa553e",
+        "size": 164820,
+        "token": "https://sourceware.org/ftp/debugedit/5.0/debugedit-5.0.tar.xz",
+        "wanted": "debugedit-5.0.tar.xz"
+      },
+      {
+        "dst_name": "0001-tweak-find-debuginfo.patch",
+        "gost12": "1c77c4229828494f8fe48666c0aae4dabdc4d57f7720a7754aad49dbeedc6f89",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "0001-tweak-find-debuginfo.patch",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/debugedit/0001-tweak-find-debuginfo.patch",
+        "sha256": "e45ccc8bf1a9608a29432d3b4bb1680b6847ab146b32c618f374612ffeed5723",
+        "size": 1209,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/debugedit/0001-tweak-find-debuginfo.patch",
+        "wanted": "0001-tweak-find-debuginfo.patch"
+      },
+      {
+        "dst_name": "0002-do-not-check-for-exec-permission.patch",
+        "gost12": "0ed98303931f327f204e9a8c2dddd71f0baa510ef73cafcd8c5d33edc4e59fa3",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "0002-do-not-check-for-exec-permission.patch",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/debugedit/0002-do-not-check-for-exec-permission.patch",
+        "sha256": "f931226d2a89004bf0c4ac5318d9cce6eae80a916762602b758c7fe3e25a15ad",
+        "size": 1370,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/debugedit/0002-do-not-check-for-exec-permission.patch",
+        "wanted": "0002-do-not-check-for-exec-permission.patch"
+      },
+      {
+        "dst_name": "0003-tests-Handle-zero-directory-entry-in-.debug_line-DWA.patch",
+        "gost12": "fc59de01a430f59f33039bf3c37b03472b4e067d4b32650006ab580684616e1a",
+        "index": 2,
+        "kind": "Patch",
+        "pool_path": "0003-tests-Handle-zero-directory-entry-in-.debug_line-DWA.patch",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/debugedit/0003-tests-Handle-zero-directory-entry-in-.debug_line-DWA.patch",
+        "sha256": "78510957b725814286d10896c4237fa4157e60ac48eb788035d0f33b3323d403",
+        "size": 4163,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/debugedit/0003-tests-Handle-zero-directory-entry-in-.debug_line-DWA.patch",
+        "wanted": "0003-tests-Handle-zero-directory-entry-in-.debug_line-DWA.patch"
+      },
+      {
+        "dst_name": "0004-scripts-find-debuginfo.in-retain-.note.GNU-stack-sec.patch",
+        "gost12": "cf3e345f251b0813cf330391335fa96873e67f1efc28b608f06bff2777d6c18c",
+        "index": 4,
+        "kind": "Patch",
+        "pool_path": "0004-scripts-find-debuginfo.in-retain-.note.GNU-stack-sec.patch",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/debugedit/0004-scripts-find-debuginfo.in-retain-.note.GNU-stack-sec.patch",
+        "sha256": "48fec0aa43ad4986a425b9024d4c060c660728ac9df1ab0a7a675d5cb2009ba9",
+        "size": 1229,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/debugedit/0004-scripts-find-debuginfo.in-retain-.note.GNU-stack-sec.patch",
+        "wanted": "0004-scripts-find-debuginfo.in-retain-.note.GNU-stack-sec.patch"
+      }
+    ],
+    "patches_total": 4,
+    "sources_total": 1,
+    "total": 5
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "5.0-1",
+    "gost12": "e3482e89aee66cec685a131ebda3e250a05c312346c58ca52f44c46a817caeee",
+    "license": "GPL-3.0-or-later AND GPL-2.0-or-later AND LGPL-2.0-or-later",
+    "name_tag": "debugedit",
+    "preprocessed_sha256": "e1911a2dcc8cc5e6b4edde38676a8bc5b1bb8fcda04439f9e1f4b1e5f3be06e3",
+    "release": "1",
+    "sha256": "ec9206497eba91975e7d1b3df266fb68c702697172b7f875f0f6dd1f98358f61",
+    "summary": "A tool for editing debug information in ELF files",
+    "url": "https://sourceware.org/debugedit",
+    "version": "5.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "raw.githubusercontent.com",
+      "sourceware.org"
+    ]
+  }
+}
